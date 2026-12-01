@@ -1,7 +1,7 @@
 ---
 title: Plan - Feature: Roll Out Proactive Planning Offer
 ticket: https://app.notion.com/p/FT-Plan-Feature-Roll-Out-Proactive-Planning-Offer-4290b9c6786f81d7ab31d57db26535b4
-status: in-progress
+status: shipped
 priority: 
 state: 
 due: 
@@ -18,6 +18,7 @@ reviewVerdict: pass
 reviewSession: 01a23178-0c2e-7131-bfb8-33c3fc72d1d9
 baseBranch: main
 reviewFingerprint: 41d3db1870a371d5b92e6d47d15ec49f31de37bce126cbc108b133b84bb77d0f
+pr: https://github.com/AaronPG095/FluentTimer/pull/17
 ---
 
 # Roll Out Proactive Planning Offer
