@@ -1,7 +1,7 @@
 ---
 title: Plan - Feature: Universal V5 Workflow Sync
 ticket: https://app.notion.com/p/FT-Plan-Feature-Universal-V5-Workflow-Sync-42b0b9c6786f817db603c2a61d97c03f
-status: in-progress
+status: shipped
 priority: 
 state: 
 due: 
@@ -18,6 +18,7 @@ reviewVerdict: pass
 reviewSession: wave1-universal-audit
 baseBranch: main
 reviewFingerprint: fc9e229d0ccbcc5321cfac59b96d481ab2ef3fc444ae9c62825d4bc9c8f2c884
+pr: https://github.com/AaronPG095/FluentTimer/pull/18
 ---
 # Universal V5 Workflow Sync
 
