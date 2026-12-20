@@ -1,44 +1,34 @@
-# Fluent Timer roadmap
+# FT Product & Release Roadmap
 
-## Stage 2 (v0.2): reliability first, then distribution ✅
+Canonical milestone roadmap for FluentTimer. Completed Stage 2 (v0.2) checklist details live in [ROADMAP-ARCHIVE.md](archive/ROADMAP-ARCHIVE.md).
 
-Agreed and delivered on 2026-10-17.
+## Current Status
 
-### Widget
-- [x] Hover is detected from the real cursor position (no stale MouseEnter).
-- [x] When the cursor is away, the widget fades and lets clicks pass through. It becomes interactive again when the cursor comes near.
-- [x] It turns vertical when snapped to the left or right screen edge, like Wispr Flow's bar.
-- [x] Buttons and the pill have screen-reader names.
-- [x] Reset button (main window and widget list).
+- **Latest shipped:** 0.3.0 (tag `v0.3.0`).
+- **Active milestone:** None (maintenance mode until next release scope is promoted from Backlog).
 
-### Keyboard
-- [x] Global hotkeys, each changeable (Backspace turns one off), with an "already used" warning:
-  - Ctrl+Alt+T: quick add
-  - Ctrl+Alt+P: pause/resume
-  - Ctrl+Alt+D: dismiss alert
-  - Ctrl+Alt+H: show/hide widget
-  - Pause/resume was planned as Ctrl+Alt+Space, but another app already used that on the dev machine.
+## Active Milestone
 
-### Multiple monitors
-- [x] The break card appears on the monitor the widget is on.
-- [x] Snapping converts with the widget's own per-monitor DPI.
+- None currently active.
 
-### History
-- [x] Rename a session's label, delete a session, add a forgotten one by hand.
-- [x] Per-day stacked bar chart, with colours that follow the label, a legend and hover tooltips.
+## Upcoming Milestones
 
-### Footprint
-- [x] WPF-UI themes load lazily. A never-shown placeholder takes the Application.MainWindow role. Tray memory went from ~110–120 MB to ~100 MB private.
+- No upcoming milestone committed yet.
 
-### Distribution
-- [x] Pushing a `v*` tag publishes a GitHub Release with `FluentTimer.exe` and its SHA-256.
-- [x] In-app update check (daily or on demand) with one-click update. The hash is verified, the exe renamed and swapped, and the app restarts.
+## Recently Shipped
 
-### Testing
-- [x] `tests/ui-smoke.ps1` runs in CI. A deliberate mutation (painting transparent windows white) makes it fail as intended.
+### 0.3.0 — Release v0.3.0
+- **Status:** Shipped
+- [x] Shipped release tagged `v0.3.0` on GitHub.
 
-## Later
-- Installer and winget package, if it gets shared more widely
-- Projects/clients with hourly rates
-- Shake alert effect; quiet mode during calls
-- Bring memory below 100 MB (would mean replacing WPF-UI controls in the main window)
+### 0.2.0 — Stage 2: Reliability & Distribution
+- **Status:** Shipped
+- [x] Delivered widget hover/edge-snap/accessibility polish, customizable global hotkeys, multi-monitor DPI awareness, history editing/charting, lazy WPF-UI theming (~100 MB private), auto-update + GitHub Releases, and CI UI smoke tests. See [ROADMAP-ARCHIVE.md](archive/ROADMAP-ARCHIVE.md).
+
+## Backlog (Unassigned)
+
+- [x] Canonical Roadmap Migration — `docs/plans/FT-Plan-Canonical-Roadmap-Migration-2026-12.plan.md`
+- [ ] Installer and winget package, if it gets shared more widely.
+- [ ] Projects/clients with hourly rates.
+- [ ] Shake alert effect; quiet mode during calls.
+- [ ] Bring memory below 100 MB (would mean replacing WPF-UI controls in the main window).

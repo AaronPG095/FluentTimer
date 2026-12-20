@@ -63,5 +63,17 @@
       "scripts/ticket.config.json"
     ]
   },
+  "versioning": {
+    "enabled": false,
+    "currentVersion": "0.3.0",
+    "activeTrain": "0.4.0",
+    "roadmapPath": "docs/ROADMAP.md",
+    "changelogPath": "CHANGELOG.md",
+    "tagPrefix": "v",
+    "requireVersionOnPlans": false
+  },
+  "roadmap": {
+    "lint": "strict"
+  },
   "mode": "universal"
 }
