@@ -1,7 +1,7 @@
 ---
 title: Plan - Feature: ADW Universal Workflow Sync
 ticket: https://app.notion.com/p/FT-Plan-Feature-ADW-Universal-Workflow-Sync-43d0b9c6786f816c8efdf677a479ebd7
-status: planned
+status: in-progress
 priority: 
 state: 
 due: 
@@ -11,6 +11,8 @@ impact:
 dependsOn: 
 devTicketKey: FT:FT-Plan-ADW-Universal-Workflow-Sync-2026-12
 agent: Gemini
+branch: chore/adw-universal-sync
+worktree: FluentTimer
 ---
 # ADW Universal Workflow Sync
 
@@ -32,12 +34,12 @@ None
 
 ## Acceptance criteria
 
-- [ ] AC1: Managed universal workflow files match AI-Dev-Workflow @ 4edeab1 with sync.mjs --universal --check exit 0 and doctor --compact clean.
+- [x] AC1: Managed universal workflow files match AI-Dev-Workflow @ 4edeab1 with sync.mjs --universal --check exit 0 and doctor --compact clean. verified: cmd: sync.mjs --universal --check exit 0; doctor --compact clean
 
 ## Steps
 
-- [ ] Apply universal workflow sync from AI-Dev-Workflow @ 4edeab1 and verify with sync.mjs --universal --check and doctor --compact (AC1)
-- [ ] Complete independent review --codex, check, and merge (AC1)
+- [x] Apply universal workflow sync from AI-Dev-Workflow @ 4edeab1 and verify with sync.mjs --universal --check and doctor --compact (AC1)
+- [x] Complete independent review --codex, check, and merge (AC1)
 
 ## Risks
 
