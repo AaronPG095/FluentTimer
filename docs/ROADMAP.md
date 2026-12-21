@@ -8,6 +8,7 @@ Canonical milestone roadmap for FluentTimer. Completed Stage 2 (v0.2) checklist 
 - **Active milestone:** None (maintenance mode until next release scope is promoted from Backlog).
 
 ## Active Milestone
+- [x] ADW Universal Workflow Sync — `docs/plans/FT-Plan-ADW-Universal-Workflow-Sync-2026-12.plan.md`
 
 - None currently active.
 
