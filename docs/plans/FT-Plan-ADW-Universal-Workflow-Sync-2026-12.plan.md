@@ -1,7 +1,7 @@
 ---
 title: Plan - Feature: ADW Universal Workflow Sync
 ticket: https://app.notion.com/p/FT-Plan-Feature-ADW-Universal-Workflow-Sync-43d0b9c6786f816c8efdf677a479ebd7
-status: in-progress
+status: shipped
 priority: 
 state: 
 due: 
@@ -29,6 +29,7 @@ reviewProvenance: codex-exec
 reviewModel: gpt-6.3-astra
 baseBranch: main
 reviewFingerprint: f8f6d073bb9d737ee83d9cb6c6ed719a744188ad38b8447eb0d86a21efa03d64
+pr: https://github.com/AaronPG095/FluentTimer/pull/20
 ---
 # ADW Universal Workflow Sync
 
